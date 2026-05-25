@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shared Document</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f3f4f6;
+    font-family: Arial, Helvetica, sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+    margin:0;
+}
+
+.container{
+    width:600px;
+    margin:12px auto;
+}
+
+.card{
+    background:#fff;
+    border:1px solid #dddddd;
+    border-radius:14px;
+    overflow:hidden;
+}
+
+/* TOP */
+
+.top{
+    padding:18px 22px;
+    border-bottom:1px solid #e5e5e5;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+.shared{
+    font-size:11px;
+    color:#8c8c8c;
+    margin-bottom:2px;
+    letter-spacing:.3px;
+}
+
+.school{
+    font-size:14px;
+    color:#111;
+    font-weight:600;
+}
+
+/* MAIN */
+
+.main{
+    padding:38px 36px 28px;
+}
+
+.icon-circle{
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    background:#f1f1f1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:28px;
+}
+
+.icon-circle svg{
+    width:22px;
+    height:22px;
+    stroke:#666;
+}
+
+.title{
+    font-size:25px;
+    line-height:1.2;
+    font-weight:600;
+    color:#101828;
+    margin-bottom:18px;
+}
+
+.desc{
+    font-size:14px;
+    line-height:1.7;
+    color:#707070;
+    margin-bottom:32px;
+}
+
+.btn{
+    display:inline-block;
+    background:#071633;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 22px;
+    border-radius:9px;
+    font-size:14px;
+    font-weight:700;
+}
+
+.line{
+    border-top:1px solid #e5e5e5;
+    margin:38px 0 26px;
+}
+
+.features{
+    display:flex;
+    gap:70px;
+}
+
+.feature{
+    display:flex;
+    gap:12px;
+}
+
+.feature svg{
+    width:18px;
+    height:18px;
+    stroke:#7d7d7d;
+    margin-top:1px;
+}
+
+.feature-title{
+    font-size:14px;
+    font-weight:600;
+    color:#222;
+    margin-bottom:2px;
+}
+
+.feature-sub{
+    font-size:13px;
+    color:#8a8a8a;
+}
+
+/* BOTTOM */
+
+.bottom{
+    border-top:1px solid #e5e5e5;
+    padding:20px 28px 26px;
+}
+
+.copy{
+    font-size:13px;
+    color:#6f6f6f;
+    margin-bottom:8px;
+    line-height:1.5;
+}
+
+.link{
+    font-size:14px;
+    font-weight:600;
+    color:#1f1f1f;
+    word-break:break-all;
+}
+
+.footer{
+    text-align:center;
+    margin-top:24px;
+    color:#7d7d7d;
+    font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="top">
+
+            <img class="logo"
+            src="https://th.bing.com/th/id/OIP.pLlqbSX8QK5IUiO0M1c5lwAAAA?w=115&h=184&c=7&r=0&o=7&pid=1.7&rm=3">
+
+            <div>
+                <div class="shared">SHARED BY</div>
+                <div class="school">
+                    Carl-Severing-Berufskolleg Bielefeld
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main">
+
+            <div class="icon-circle">
+
+                <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M14 3v6h6"/>
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 13h6M9 17h6"/>
+                </svg>
+
+            </div>
+
+            <div class="title">
+                A document has been shared with you
+            </div>
+
+            <div class="desc">
+                Carl-Severing-Berufskolleg Bielefeld has sent you a secure document for your review. Please open it using the button below to view its contents.
+            </div>
+
+            <a href="#" class="btn">
+                VIEW DOCUMENT HERE
+            </a>
+
+            <div class="line"></div>
+
+            <div class="features">
+
+                <div class="feature">
+
+                    <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"/>
+                    </svg>
+
+                    <div>
+                        <div class="feature-title">
+                            Secure delivery
+                        </div>
+
+                        <div class="feature-sub">
+                            Encrypted in transit
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="feature">
+
+                    <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8">
+                        <circle cx="12" cy="12" r="9"></circle>
+
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 7v5l3 2"/>
+                    </svg>
+
+                    <div>
+
+                        <div class="feature-title">
+                            Time-sensitive
+                        </div>
+
+                        <div class="feature-sub">
+                            Please review promptly
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="bottom">
+
+            <div class="copy">
+                If the button does not work, copy and paste this link into your browser:
+            </div>
+
+            <div class="link">
+                https://office........
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Carl-Severing-Berufskolleg Bielefeld
+    </div>
+
+</div>
+
+</body>
+</html>
